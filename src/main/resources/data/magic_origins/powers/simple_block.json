@@ -1,0 +1,5 @@
+{
+	"type": "magic_origins:mimic",
+	"mode":	"inv_block",
+	"block": "minecraft:redstone_lamp[lit=true]"
+}

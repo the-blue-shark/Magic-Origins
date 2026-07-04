@@ -1,0 +1,6 @@
+{
+  "type": "magic_origins:mimic",
+  "mode": "simple_entity",
+  "entity_type": "minecraft:donkey",
+  "nbt": "{Glowing:1b,ChestedHorse:1b,SaddleItem:{id:\"minecraft:saddle\",Count:1b}}"
+}

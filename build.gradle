@@ -1,5 +1,5 @@
 plugins {
-	id 'fabric-loom' version '1.5-SNAPSHOT'
+	id 'fabric-loom' version '1.6-SNAPSHOT'
 	id 'maven-publish'
 }
 
@@ -80,6 +80,9 @@ dependencies {
 	modApi("dev.onyxstudios.cardinal-components-api:cardinal-components-entity:${cca_version}") {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
+	modApi("com.github.Virtuoel:Pehkui:${pehkui_version}", {
+		exclude group: "net.fabricmc.fabric-api"
+	})
 
 	include modApi("com.jamieswhiteshirt:reach-entity-attributes:${project.reach_version}")
 

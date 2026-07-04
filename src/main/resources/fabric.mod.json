@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "modid",
+  "id": "magic_origins",
   "version": "${version}",
 
   "name": "Example Mod",
@@ -16,21 +16,21 @@
   },
 
   "license": "MIT",
-  "icon": "assets/modid/icon.png",
+  "icon": "",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "io.example.yourname.yourmod.ExampleMod"
+      "io.github.theblueshark.magic_origins.MagicOriginsMod"
     ],
     "client": [
-      "io.example.yourname.yourmod.ExampleModClient"
+      "io.github.theblueshark.magic_origins.MagicOriginsModClient"
     ],
     "calio:ordered-resource-listener": [
-      "io.example.yourname.yourmod.ExampleMod"
+      "io.github.theblueshark.magic_origins.MagicOriginsMod"
     ]
   },
   "mixins": [
-	  "modid.mixins.json"
+	  "magic_origins.mixins.json"
   ],
   "depends": {
     "java": ">=17",

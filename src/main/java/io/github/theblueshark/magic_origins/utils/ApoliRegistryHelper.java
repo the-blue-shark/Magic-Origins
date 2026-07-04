@@ -1,4 +1,4 @@
-package io.example.yourname.yourmod.utils;
+package io.github.theblueshark.magic_origins.utils;
 
 import io.github.apace100.apoli.power.factory.PowerFactory;
 import io.github.apace100.apoli.power.factory.PowerFactorySupplier;

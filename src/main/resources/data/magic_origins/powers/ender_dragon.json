@@ -1,0 +1,6 @@
+{
+  "type": "magic_origins:mimic",
+  "mode": "simple_entity",
+  "entity_type": "minecraft:ender_dragon",
+  "nbt": "{DragonPhase:8}{DragonPhase:8}"
+}
